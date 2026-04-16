@@ -1,0 +1,16 @@
+# Dependencias (esta es la más importante)
+node_modules/
+
+# Variables de entorno (para proteger tus claves de MongoDB)
+.env
+
+# Archivos de sistema y logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.DS_Store
+
+# Archivos comprimidos (como ese .7z que se ve en tu imagen)
+*.7z
+*.zip
+*.rar
